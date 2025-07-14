@@ -13,9 +13,9 @@ Modules communicate using **MQTT (Message Queue Telemetry Transport)** - a light
 
 Click on a module below to see its documentation, setup, and usage instructions:
 
-- [MQTT Broker (Mosquitto)](./MQTT-Broker.md)
-- [API Service](./API-Service.md)
-- [Motor Controller](./Motor-Controller.md)
+- [MQTT Broker (Mosquitto)](./MQTT-Broker)
+- [API Service](./API-Service)
+- [Motor Controller](./Motor-Controller)
 - [Lidar Controller](./Lidar-Controller.md)
 - [Navigation Service](./Navigation-Service.md)
 
