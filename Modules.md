@@ -29,7 +29,7 @@ Click on a module below to see its documentation, setup, and usage instructions:
 - Java, Maven, Spring Boot
 - [RPLIDAR SDK](https://github.com/Slamtec/rplidar_sdk)
 > [!TIP]
-> The [first setup](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/setup.sh) script installs all the dependencies automatically.
+> The [first setup](../../blob/main/setup.sh) script installs all the dependencies automatically.
 
 ---
 
