@@ -30,6 +30,7 @@ Click on a module below to see its documentation, setup, and usage instructions:
 - [RPLIDAR SDK](https://github.com/Slamtec/rplidar_sdk)
 > [!TIP]
 > The [first setup](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/setup.sh) script installs all the dependencies automatically.
+
 ---
 
 ## 📌 Conventions
@@ -37,7 +38,7 @@ Click on a module below to see its documentation, setup, and usage instructions:
 - Always start the **MQTT Broker first**, then start individual modules.
 - Use **named `screen` sessions** so that utility scripts (like [stop.sh](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/stop.sh)) can manage them correctly.
 - Each module page provides basic commands for build, run, test, and stop.
-- Every dependency is automaticaly installed by the 
+- Every dependency is autocratically installed by the [setup.sh](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/start.sh) script
 > [!TIP]
 > There are scripts which automate the [start](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/start.sh) and [stop](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/stop.sh) process.
 
