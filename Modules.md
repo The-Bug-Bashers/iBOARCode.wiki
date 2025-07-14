@@ -33,7 +33,7 @@ Click on a module below to see its documentation, setup, and usage instructions:
 
 ---
 
-## 📌 Conventions
+## Conventions
 
 - Always start the **MQTT Broker first**, then start individual modules.
 - Use **named `screen` sessions** so that utility scripts (like [stop.sh](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/stop.sh)) can manage them correctly.
