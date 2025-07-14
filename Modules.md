@@ -13,11 +13,11 @@ Modules communicate using **MQTT (Message Queue Telemetry Transport)** - a light
 
 Click on a module below to see its documentation, setup, and usage instructions:
 
-- [MQTT Broker (Mosquitto)](./MQTT-Broker)
-- [API Service](./API-Service)
-- [Motor Controller](./Motor-Controller)
-- [Lidar Controller](./Lidar-Controller)
-- [Navigation Service](./Navigation-Service)
+- [MQTT Broker (Mosquitto)](../MQTT-Broker)
+- [API Service](../API-Service)
+- [Motor Controller](../Motor-Controller)
+- [Lidar Controller](../Lidar-Controller)
+- [Navigation Service](../Navigation-Service)
 
 ---
 
@@ -29,15 +29,15 @@ Click on a module below to see its documentation, setup, and usage instructions:
 - Java, Maven, Spring Boot
 - [RPLIDAR SDK](https://github.com/Slamtec/rplidar_sdk)
 > [!TIP]
-> The [first setup](../../blob/main/setup.sh) script installs all the dependencies automatically.
+> The [first setup](../blob/main/setup.sh) script installs all the dependencies automatically.
 
 ---
 
 ## Conventions
 
 - Always start the **MQTT Broker first**, then start individual modules.
-- Use **named `screen` sessions** so that utility scripts (like [stop.sh](../../blob/main/stop.sh)) can manage them correctly.
+- Use **named `screen` sessions** so that utility scripts (like [stop.sh](../blob/main/stop.sh)) can manage them correctly.
 - Each module page provides basic commands for build, run, test, and stop.
-- Every dependency is autocratically installed by the [setup.sh](../../blob/main/start.sh) script
+- Every dependency is autocratically installed by the [setup.sh](../blob/main/start.sh) script
 > [!TIP]
-> There are scripts which automate the [start](../../blob/main/start.sh) and [stop](../../blob/main/stop.sh) process.
+> There are scripts which automate the [start](../blob/main/start.sh) and [stop](../blob/main/stop.sh) process.
