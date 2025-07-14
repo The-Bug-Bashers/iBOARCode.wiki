@@ -36,10 +36,8 @@ Click on a module below to see its documentation, setup, and usage instructions:
 ## Conventions
 
 - Always start the **MQTT Broker first**, then start individual modules.
-- Use **named `screen` sessions** so that utility scripts (like [stop.sh](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/stop.sh)) can manage them correctly.
+- Use **named `screen` sessions** so that utility scripts (like [stop.sh](../../blob/main/stop.sh)) can manage them correctly.
 - Each module page provides basic commands for build, run, test, and stop.
-- Every dependency is autocratically installed by the [setup.sh](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/start.sh) script
+- Every dependency is autocratically installed by the [setup.sh](../../blob/main/start.sh) script
 > [!TIP]
-> There are scripts which automate the [start](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/start.sh) and [stop](https://github.com/The-Bug-Bashers/iBOARCode/blob/main/stop.sh) process.
-
----
+> There are scripts which automate the [start](../../blob/main/start.sh) and [stop](../../blob/main/stop.sh) process.
